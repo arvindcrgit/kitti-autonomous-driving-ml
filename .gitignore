@@ -10,8 +10,9 @@ venv/
 .ipynb_checkpoints/
 
 # Datasets
-data/raw/*
-data/processed/*
+data/raw/
+data/processed/
+data/samples/
 !data/README.md
 
 # Model weights
