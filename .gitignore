@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/*
+data/processed/*
+!data/README.md
+
+# Model weights
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Outputs
+output/
+runs/
+reports/figures/*.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
