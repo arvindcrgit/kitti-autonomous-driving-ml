@@ -31,3 +31,15 @@ reports/figures/*.png
 
 # OS
 .DS_Store
+
+# Trained model weights
+models/weights/
+
+# Training artifacts
+reports/training/
+
+# Generated predictions
+runs/
+output/
+# Large training artifacts
+reports/training/

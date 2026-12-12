@@ -1,0 +1,2 @@
+image,ground_truth,predictions,TP,FP,FN,precision,recall
+001796.png,5,4,4,0,1,1.0,0.8

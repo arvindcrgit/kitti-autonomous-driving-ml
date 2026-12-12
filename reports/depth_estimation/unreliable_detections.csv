@@ -1,0 +1,2 @@
+image_id,car_number,ground_truth_m,bbox,reason
+006310,7,67.333,"[681.87, 161.05, 702.24, 176.73]",Near horizon or invalid geometry
