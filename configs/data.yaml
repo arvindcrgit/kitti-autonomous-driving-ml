@@ -1,0 +1,7 @@
+path: /absolute/path/to/kitti_yolo
+train: images/train
+val: images/val
+
+nc: 1
+names:
+  0: Car
